@@ -37,7 +37,7 @@ Spotijukebox is built using the following technologies:
 - **Database**: Firebase for real-time data sync
 - **Other Tools**: Docker for deployment, Jest for testing
 
-Refer to the [Development Setup Guide](#development-setup-guide) for detailed steps to set up your local environment.
+Refer to the [Development Guide](#development-guide) for detailed steps to set up your local environment.
 
 ---
 
